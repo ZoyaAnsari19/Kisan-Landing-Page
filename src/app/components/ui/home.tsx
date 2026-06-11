@@ -358,12 +358,15 @@ const SALARY = /* html */ `
     <p class="note-line reveal"><i class="fas fa-arrow-trend-up"></i> Rural market se 2&ndash;3 guna salary.</p>
     <div class="salary-feature reveal" style="margin-top:30px">
       <div class="km-img r-3xl ar-16-10">
-        <img src="/static/img/salary-ev.webp" width="1000" height="625" alt="Kisan Mitra ka branded solar-roof electric scooter gaon ki sadak par" loading="lazy" decoding="async" />
-        <span class="img-chip bl"><i class="fas fa-bolt"></i> Solar-roof EV · har officer ko</span>
+        <img src="/static/img/vehicles.png" width="1200" height="800" alt="Kisan Mitra branded solar-roof e-scooter aur EV car gaon ki sadak par" loading="lazy" decoding="async" />
       </div>
-      <div>
+      <div class="salary-feature-copy">
         <h3 style="font-family:var(--serif);font-size:1.5rem;color:var(--forest);margin-bottom:10px">Branded Electric Vehicle</h3>
         <p style="color:var(--brown)">VLE/VLM ko solar-roof e-scooter, TLO/DLO ko EV car — kaam ke liye, gaon-gaon ghoomne ke liye, bina kisi petrol kharch ke. Har officer ki pehchaan.</p>
+        <div class="salary-badges">
+          <span class="salary-badge"><i class="fas fa-motorcycle"></i> VLE/VLM · Activa</span>
+          <span class="salary-badge"><i class="fas fa-car"></i> TLO/DLO · Tata Tiago EV (base, modified)</span>
+        </div>
       </div>
     </div>
     <div class="card-grid reveal" style="margin-top:24px">
